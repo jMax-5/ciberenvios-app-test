@@ -1,0 +1,7 @@
+
+RESULTADOS DEL SUMMARY REPORT
+- Peticiones ejecutadas :50
+- Tiempo promedio : 179 ms
+- Porcentaje de error : 0 %
+
+
